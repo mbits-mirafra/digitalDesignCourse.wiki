@@ -13,7 +13,7 @@
 3|[Logic gates, Boolean algebra, application of Boolean algebra in minimization of Boolean expressions](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/CONTENTS-PAGE)|
 4|[Boolean minimization using K-map and Quine McCluskey method. Introduction to Verilog](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Boolean-minimization-using-K-map-and-Quine-McCluskey-method.-Introduction-to-Verilog)|
 5|[MSI Logic: Multiplexer, De-multiplexer ,encoder, decoder](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder)|
-6|[Arithmetic circuits: Adder, subtractor, multiplier, comparator](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Arithmetic-circuits:-Adder,-subtractor,-multiplier,-comparator)|
+6|[Arithmetic circuits: Adder, subtractor, multiplier, comparator](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Arithmetic-circuits)|
 7|[Latches and flipflop (SR, JK, T, D)](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,-ffs-and-Counters)|
 8|[Registers](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers)|
 9|[Counters](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Counters.)|
