@@ -36,7 +36,7 @@
    * [De-multiplexer](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#de-multiplexer)
     * [Encoder](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#encoder)
    * [Decoder](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#decoder)
- * [06. Arithmetic Circuits](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Arithmetic-circuits:-Adder,-subtractor,-multiplier,-comparator)
+ * [06. Arithmetic Circuits](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Arithmetic-circuits)
     * [Adders](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Adders#adders)
     * [N-bit Parallel adder](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/n-bit-parallel-adder)
     * [Binary adder/subtractor](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Parallel-adder-subtractor)
