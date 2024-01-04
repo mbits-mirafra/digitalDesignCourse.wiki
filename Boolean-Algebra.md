@@ -77,22 +77,22 @@ Boolean algebra is used in artificial intelligence to represent and manipulate l
 
 |**Sr.no**| **TOPICS**| 
 |:--------|:-----------------------------------------------|
-1|[Null Rule](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#null-rule)| 
-2|[Identity Rule](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#identity-rule)|
-3|[Complement Rule](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#complement-rule)|
-4|[Involution Rule](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#involution-rule)|
+1|[Null Rule](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#null-rule)| 
+2|[Identity Rule](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#identity-rule)|
+3|[Complement Rule](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#complement-rule)|
+4|[Involution Rule](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Rules-of-Boolean-Algebra#involution-rule)|
 
 ## Laws of Boolean Algebra
 
 |**Sr.no**| **TOPICS**| 
 |:--------|:-----------------------------------------------|
-1|[Commutative Law](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#commutative-law)| 
-2|[Associative Law](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#associative-law)|
-3|[Distributive Law](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#distributive-law)|
-4|[Idempotence Law](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#idempotence-law)|
-5|[Redundance Law](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#redundance-law)|
-6|[De-Morgans Theorem](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#what-is-de-morgans-law)|
-7|[Consensus Theorem](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#consensus-theorem)|
+1|[Commutative Law](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#commutative-law)| 
+2|[Associative Law](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#associative-law)|
+3|[Distributive Law](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#distributive-law)|
+4|[Idempotence Law](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#idempotence-law)|
+5|[Redundance Law](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#redundance-law)|
+6|[De-Morgans Theorem](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#what-is-de-morgans-law)|
+7|[Consensus Theorem](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Laws-of-Boolean-Algebra#consensus-theorem)|
 
 ## Precedence Rule
 

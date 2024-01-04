@@ -13,15 +13,15 @@ Let's learn how to make a conversion!
 
 |**Sr.no**| **topics**                             | 
 |:--------|:-----------------------------------------------|
-1|[SR flip-flop to Jk flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/SR-flip-flop-to-JK-flip-flop)| 
-2|[SR flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/SR-flip-flop-to-T-flip-flop) | 
-3|[SR flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/SR-flip-flop-to-D-flip-flop) | 
-4|[JK flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/JK-flip-flop-to-SR-flip-flop)| 
-5|[JK flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/JK-flip-flop-to-D-flip-flop) | 
-6|[JK flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/JK-flip-flop-to-T-flip-flop) | 
-7|[D flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-SR-FLIP-FLOP)| 
-8|[D flip-flop to JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-JK-FLIP-FLOP) | 
-9|[D flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-T-FLIP-FLOP) | 
-10|[T flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-SR-FLIP-FLOP)| 
-11|[T flip-flop to JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-JK-FLIP-FLOP) | 
-12|[T flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-D-FLIP-FLOP) | 
+1|[SR flip-flop to Jk flip-flop ](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/SR-flip-flop-to-JK-flip-flop)| 
+2|[SR flip-flop to T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/SR-flip-flop-to-T-flip-flop) | 
+3|[SR flip-flop to D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/SR-flip-flop-to-D-flip-flop) | 
+4|[JK flip-flop to SR flip-flop ](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/JK-flip-flop-to-SR-flip-flop)| 
+5|[JK flip-flop to D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/JK-flip-flop-to-D-flip-flop) | 
+6|[JK flip-flop to T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/JK-flip-flop-to-T-flip-flop) | 
+7|[D flip-flop to SR flip-flop ](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-SR-FLIP-FLOP)| 
+8|[D flip-flop to JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-JK-FLIP-FLOP) | 
+9|[D flip-flop to T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/D-FLIP-FLOP-TO-T-FLIP-FLOP) | 
+10|[T flip-flop to SR flip-flop ](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-SR-FLIP-FLOP)| 
+11|[T flip-flop to JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-JK-FLIP-FLOP) | 
+12|[T flip-flop to D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-D-FLIP-FLOP) | 

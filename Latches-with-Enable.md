@@ -7,5 +7,5 @@ Example: Keyboard
 
 |**Sr.no**| **topics**                             | 
 |:--------|:-----------------------------------------------|
-1|[Latch with Asynchronous enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches-with-Asynchronous-Enable)| 
-2|[Latch with Synchronous enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches-with-Synchronous-Enable) | 
+1|[Latch with Asynchronous enable](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches-with-Asynchronous-Enable)| 
+2|[Latch with Synchronous enable](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches-with-Synchronous-Enable) | 

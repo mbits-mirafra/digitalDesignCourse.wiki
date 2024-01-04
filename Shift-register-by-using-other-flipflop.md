@@ -2,7 +2,7 @@
 SISO Shift register diagram is shown below which includes 4-T flip-flops. At first we need to convert the T flipflop into D.  So these FFs are synchronous through each other because the equal CLK signal is applied in each Flip Flop.
  
 
-(https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-D-FLIP-FLOP - Refer to know about the coversion from T to D flipflop).
+(https://github.com/mbits-mirafra/digitalDesignCourse/wiki/T-FLIP-FLOP-TO-D-FLIP-FLOP - Refer to know about the coversion from T to D flipflop).
 
 
 ![image](https://user-images.githubusercontent.com/118187955/229863424-fc9dfe19-688c-44d5-a5c2-9828d26943a8.png)

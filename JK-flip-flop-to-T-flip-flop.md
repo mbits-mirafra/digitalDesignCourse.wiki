@@ -3,7 +3,7 @@
 
 **Step 1: Write the truth table of the required flip-flop**
 
-Here the required flip-flop is [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
+Here the required flip-flop is [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
 
 ![T TRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225273828-54a04f02-beee-4f76-942a-7af1b65a57e7.png)
 
@@ -11,11 +11,11 @@ Here the required flip-flop is [T flip-flop](https://github.com/muneeb-mbytes/di
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
 
 ![JK EXCITATION drawio](https://user-images.githubusercontent.com/73732585/225204781-897e0174-6869-410b-ad32-33568fbe931a.png)
 
-**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) from [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
+**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) from [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
 
 ![T COMB JKTRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225275749-e8967597-a396-49f4-a87e-05604b5ecb80.png)
 
@@ -23,7 +23,7 @@ In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesig
 
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is JK.
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is JK.
 
 
 Therefore, write the Boolean expressions for J and K from the conversion table using K-Maps.

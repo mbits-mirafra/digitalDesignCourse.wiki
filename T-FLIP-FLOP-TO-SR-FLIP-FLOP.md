@@ -3,7 +3,7 @@
 
 **Step 1: Write the truth table of the required flip-flop**
 
-Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop)
+Here the required flip-flop is [SR flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop)
 
 ![ST TRUTH drawio](https://user-images.githubusercontent.com/73732585/225282333-af9b5554-e74f-4699-8c84-02d38c7d9d8c.png)
 
@@ -11,12 +11,12 @@ Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/d
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
 
 ![EXC T drawio](https://user-images.githubusercontent.com/73732585/225277915-31041746-d297-4a1c-adf5-59e497238cea.png)
 
 
-**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [SR flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop) from [T flip-flop](hhttps://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) is as follows**
+**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [SR flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop) from [T flip-flop](hhttps://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) is as follows**
 
 ![T SR COMB drawio](https://user-images.githubusercontent.com/73732585/225279479-deb7156b-e2ef-4065-ae44-646bebc09d6f.png)
 
@@ -26,7 +26,7 @@ In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesig
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
 
 
 Therefore, write the Boolean expression for T from the conversion table using K-Maps.
@@ -44,7 +44,7 @@ Expression for T would be
 
 **Step 5: Draw the circuit for implementing SR flip-flop from T flip-flop**
 
-For this, connect the input of the [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
+For this, connect the input of the [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
 
 
 Therefore, the circuit would be:

@@ -1,6 +1,6 @@
 **Step 1: Write the truth table of the required flip-flop**
 
-Here the required flip-flop is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
+Here the required flip-flop is [D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
 
 
 ![D TRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225288011-b2097ab4-3d52-47cd-b04a-918da5ddd9af.png)
@@ -8,21 +8,21 @@ Here the required flip-flop is [D flip-flop](https://github.com/muneeb-mbytes/di
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop)
 
 ![EXC T drawio](https://user-images.githubusercontent.com/73732585/225288086-0bce0f5f-d973-4dba-a060-56803cedf79b.png)
 
 
 **Step 3: The conversion table, which is a combination of truth table and excitation table**
 
-To implement a [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) from T flip-flop is as follows
+To implement a [D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) from T flip-flop is as follows
 
 ![T TO D COMB drawio](https://user-images.githubusercontent.com/73732585/225288653-17b34bb0-bf21-4426-ae0c-08a52d17337c.png)
 
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
 
 Therefore, write the Boolean expression for T from the conversion table using K-Maps.
 
@@ -37,7 +37,7 @@ Expression for T would be
 
 **Step 5: Draw the circuit for implementing D flip-flop from T flip-flop**
 
-For this, connect the input of the [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
+For this, connect the input of the [T flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
 
 Therefore, the circuit would be:
 

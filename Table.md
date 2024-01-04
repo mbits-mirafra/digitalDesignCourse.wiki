@@ -68,7 +68,7 @@ Similarly, from the truth table, we can also observe, when T = 1, the state of t
 
 From the truth table, we can observe that, when the T input is 0, there is no change in the state. So for the state transition from the present state to the next state, i.e., from Qn = 0 to Qn+1 = 0 and from Qn = 1 to Qn+1 = 1, the excitation input require is T = 0. It is filled in the first and the fourth row in the excitation table.
 
-![t vb drawio](https://github.com/muneeb-mbytes/digitalDesignCourse/assets/73732585/1eab4044-74fa-4cda-8d9f-7f32ef23bc44)
+![t vb drawio](https://github.com/mbits-mirafra/digitalDesignCourse/assets/73732585/1eab4044-74fa-4cda-8d9f-7f32ef23bc44)
 
 
 

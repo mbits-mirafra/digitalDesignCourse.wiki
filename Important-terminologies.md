@@ -55,4 +55,4 @@ arc.
 * The present state designates the state of flip-flops before the occurrence of a clock pulse. 
 * The next state shows the states of flip-flops after the clock pulse, and the output section lists the value of the output variables during the present state.
 
-[State Diagram and State Table](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/State-Table-and-State-Diagram)
+[State Diagram and State Table](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/State-Table-and-State-Diagram)

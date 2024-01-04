@@ -36,7 +36,7 @@ The circuit diagram and Truth table for the multiplier are shown below.
 
 ![mul](https://user-images.githubusercontent.com/126596915/232694297-fda3c136-eb8a-4b76-98de-479fbe2f1ec7.png)
 
-Here HA represents [Half Adder](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Adders#1-half-adder). Fig1 can also be drawn as-
+Here HA represents [Half Adder](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Adders#1-half-adder). Fig1 can also be drawn as-
 
 ![mult1](https://user-images.githubusercontent.com/126596915/232720906-5f667162-8f85-4b37-92fd-32bbe0eaa1d7.png)
 
@@ -84,7 +84,7 @@ Based on the above equation circuit diagram can be drawn as shown
 
 # Multiplier using shift register
 
-Multiplier can also be implemented using [shift registers](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#what-is-a-shift-register-)
+Multiplier can also be implemented using [shift registers](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#what-is-a-shift-register-)
 
 * It consists of shift registers(accumulator, multiplier), Adder, Mux & clock
 * Accumulator stores the sum from the adder.

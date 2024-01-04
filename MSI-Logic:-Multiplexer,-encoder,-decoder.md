@@ -49,9 +49,9 @@ for 2 selection lines the number of inputs=2^2
 # Type of  Multiplexer
 |**Sr.no**| **topics**                             | 
 |:--------|:-----------------------------------------------|
-1|[2-to-1](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#2-to-1-multiplexer)| 
-2|[4-to-1](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#41-multiplexer) | 
-3|[8-to-1 ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#8-to-1-multiplexer) |
+1|[2-to-1](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#2-to-1-multiplexer)| 
+2|[4-to-1](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#41-multiplexer) | 
+3|[8-to-1 ](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#8-to-1-multiplexer) |
 
 # 2 to 1 Multiplexer
 In 2×1 multiplexer, there are only two inputs, i.e., A0 and A1, 1 selection line, i.e., S0 and single outputs, i.e., Y. 
@@ -205,8 +205,8 @@ In digital systems, many times it is necessary to select a  multiple data line f
 # Type of De-multiplexer (De-mux)
 |**Sr.no**| **topics**                             | 
 |:--------|:-----------------------------------------------|
-1|[1-to-2](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#1-to-2-de-multiplexer)| 
-2|[1-to-4](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#1-to-4-de-multiplexer) | 
+1|[1-to-2](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#1-to-2-de-multiplexer)| 
+2|[1-to-4](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/MSI-Logic:-Multiplexer,-encoder,-decoder#1-to-4-de-multiplexer) | 
 
 # 1 to 2 De-multiplexer
 In the 1 to 2 De-multiplexer, there are only two outputs, i.e., Y0, and Y1, 1 selection lines, i.e., S0, and single input, i.e., A. 

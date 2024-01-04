@@ -106,7 +106,7 @@ Y=Q<sub>B</sub>+Q<sub>A</sub>
 
 **In Moore Model state reduction is not possible because the output is not directly dependent on the input given.**
 
-[Moore over-lapping Model](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Moore-over-lapping-Method)
+[Moore over-lapping Model](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Moore-over-lapping-Method)
 
 
 

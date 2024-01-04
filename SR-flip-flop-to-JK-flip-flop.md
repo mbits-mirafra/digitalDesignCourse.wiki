@@ -1,6 +1,6 @@
 **Step 1: Write the truth table of the required flip-flop**
 
-Here the required flip-flop is [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
+Here the required flip-flop is [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
 
 
 ![JK TRUTH drawio](https://user-images.githubusercontent.com/73732585/225329357-a417a992-bf58-441b-b65e-7ba6dd8ac224.png)
@@ -9,8 +9,8 @@ Here the required flip-flop is [JK flip-flop](https://github.com/muneeb-mbytes/d
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop)
-is [SR flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop)
+is [SR flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
 
 ![EXCI SR drawio](https://user-images.githubusercontent.com/73732585/225339045-2a12f5ba-3883-421d-b158-f34782453e54.png)
 

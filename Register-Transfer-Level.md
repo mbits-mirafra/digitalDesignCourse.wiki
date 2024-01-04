@@ -24,7 +24,7 @@ RTL (Register-Transfer Level) design is a digital design technique used to creat
 2. Finite State Machine (FSM): RTL designs of FSMs are commonly used in digital systems that require sequential logic, such as in control units of processors
 3. Multiplexer (MUX): An RTL design of a multiplexer selects one input from multiple inputs based on the control signals
 
-[RTL Architecture](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/RTL%20Architecture) 
+[RTL Architecture](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/RTL%20Architecture) 
 
 ## RTL design tools:
 * Xilinx/AMD- Vivado

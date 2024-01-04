@@ -89,4 +89,4 @@ For example, if a user wants to print a large format poster from an image captur
 
 
 
-[Components of Digital System](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Components-Of-Digital-System)
+[Components of Digital System](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Components-Of-Digital-System)

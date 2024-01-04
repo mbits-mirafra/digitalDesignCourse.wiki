@@ -15,8 +15,8 @@ A latch is an electronic device that changes its output immediately on the basis
 
 |**Sr.no**| **topics**                             | 
 |:--------|:-----------------------------------------------|
-1|[Latch with enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches-with-Enable)| 
-2|[Latch without enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches-without-Enable) | 
+1|[Latch with enable](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches-with-Enable)| 
+2|[Latch without enable](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches-without-Enable) | 
 
 ## Advantages of latch in electronics
 * Latch is faster because it has no need to wait for a clock signal so they are most used in high speed designs 
@@ -28,7 +28,7 @@ A latch is an electronic device that changes its output immediately on the basis
 * The major advantage of the latches is “Time-Borrowing”
 
 
-Time-Borrowing ----> It is the property of latch, a path ending at a latch can borrow time from the next path in the pipeline such that the overall time of two paths remains the same. [For example click here](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Example-for-time-borrowing-property)
+Time-Borrowing ----> It is the property of latch, a path ending at a latch can borrow time from the next path in the pipeline such that the overall time of two paths remains the same. [For example click here](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Example-for-time-borrowing-property)
 
 
 ## Disadvantages of Latches

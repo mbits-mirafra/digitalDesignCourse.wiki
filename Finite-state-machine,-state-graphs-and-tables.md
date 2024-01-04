@@ -63,6 +63,6 @@ For example, a traffic light can be represented as an FSM with different states(
 <p align="center"><img src="https://user-images.githubusercontent.com/108125369/225095001-e593cda5-c50b-4c83-b8eb-fb941968bc0a.png" height="50%" width="50%">
 
 
-### [Some important terminologies to understand FSMs](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Important-terminologies)
+### [Some important terminologies to understand FSMs](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Important-terminologies)
 
 

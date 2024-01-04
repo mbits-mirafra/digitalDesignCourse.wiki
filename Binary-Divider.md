@@ -58,8 +58,8 @@ quotient - 1011 (11 in decimal)  and Reminder - 01
 
 ### Division Methods
 
-* [Restoring Division](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Restoring-Division)
-* [Non Restoring Division](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/NON--Restoring-Division)
+* [Restoring Division](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Restoring-Division)
+* [Non Restoring Division](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/NON--Restoring-Division)
 
  
 

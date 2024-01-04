@@ -3,25 +3,25 @@
 
 **Step 1: Write the truth table of the required flip-flop**
 
-Here the required flip-flop is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
+Here the required flip-flop is [D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
 
 ![D TRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225269245-f38c40a1-1094-43cc-a6f5-0a27faeec03f.png)
 
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
 
 ![JK EXCITATION drawio](https://user-images.githubusercontent.com/73732585/225204781-897e0174-6869-410b-ad32-33568fbe931a.png)
 
-**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) from [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
+**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [D flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) from [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
 
 ![COMB D AND JK drawio](https://user-images.githubusercontent.com/73732585/225359533-04e39446-6b13-4296-a28f-058ebde946c9.png)
 
 
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
-In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is JK.
+In this case the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is JK.
 
 
 Therefore, write the Boolean expressions for J and K from the conversion table using K-Maps.
@@ -47,9 +47,9 @@ Therefore, the expression for K would be
 
 
 **Step 5: Draw the circuit for implementing SR flip-flop from JK flip-flop**
-For this, connect the J input of the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) (JK flip-flop) to D as obtained from the expression of J.
+For this, connect the J input of the given [flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) (JK flip-flop) to D as obtained from the expression of J.
 
-And connect the K input of the [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) to D', as obtained from the expression of K.
+And connect the K input of the [JK flip-flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) to D', as obtained from the expression of K.
 
 Therefore, the circuit would be:
 

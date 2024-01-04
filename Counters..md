@@ -11,6 +11,6 @@ Based on the state diagram, the robot path can be determined.
 Counters are broadly classified into 2 types:
 |**Sr.no**| **TOPICS**| 
 |:--------|:-----------------------------------------------|
-1|[Synchronous Counters (Single Clock)](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Synchronous-Counters) 
-2|[ Asynchronous Counters (Different Clock)](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Asynchronous-counters)|
+1|[Synchronous Counters (Single Clock)](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Synchronous-Counters) 
+2|[ Asynchronous Counters (Different Clock)](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Asynchronous-counters)|
 

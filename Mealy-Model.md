@@ -125,9 +125,9 @@ Observe that both the next state and the output are Boolean functions of the inp
 
 **Therefore the given synchronous circuit is a Mealy machine.**
 
-[Implementation using D flip flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Implementation-using-D-flip-flop)
+[Implementation using D flip flop](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Implementation-using-D-flip-flop)
 
 
-[State Reduction](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/State-Reduction)
+[State Reduction](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/State-Reduction)
 
-[Overlapping Model](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Overlapping-Model)
+[Overlapping Model](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Overlapping-Model)

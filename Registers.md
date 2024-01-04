@@ -14,11 +14,11 @@ There are several types of shift registers, including:
 
 |**Sr.no**| **Registers**                                   |                                          
 |:--------|:-----------------------------------------------|
-1|[SISO](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#siso-serial-in-serial-out)|  
-2|[SIPO](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#sipo-serial-in-parallel-out) |  
-3|[PISO](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#piso-parallel-in-serial-out) |  
- 4|[PIPO](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#pipo-parallel-in-parallel-out) |  
-5|[USR](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Registers#usr-universal-shift-register) |  
+1|[SISO](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#siso-serial-in-serial-out)|  
+2|[SIPO](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#sipo-serial-in-parallel-out) |  
+3|[PISO](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#piso-parallel-in-serial-out) |  
+ 4|[PIPO](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#pipo-parallel-in-parallel-out) |  
+5|[USR](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Registers#usr-universal-shift-register) |  
 
 
 # SISO (Serial in serial out)

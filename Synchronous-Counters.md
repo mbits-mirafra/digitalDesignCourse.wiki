@@ -2,10 +2,10 @@
 
 |**Sr.no**| **Synchronous Counters**                             |                                                            
 |:--------|:-----------------------------------------------|
-1|[Synchronous up/down counter](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Synchronous-Counters#synchronous-updown-counter)|
-2|[Mod 4 ring counter](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Synchronous-Counters#mod-4-ring-counter-one-hot-counter)|
-3|[Mod 8 jhonson counter](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Synchronous-Counters#mod-8-johnson-counter)|
-4|[Mod 7 twisted ring counter](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Synchronous-Counters#mod-7-twisted-ring-counter)|
+1|[Synchronous up/down counter](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Synchronous-Counters#synchronous-updown-counter)|
+2|[Mod 4 ring counter](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Synchronous-Counters#mod-4-ring-counter-one-hot-counter)|
+3|[Mod 8 jhonson counter](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Synchronous-Counters#mod-8-johnson-counter)|
+4|[Mod 7 twisted ring counter](https://github.com/mbits-mirafra/digitalDesignCourse/wiki/Synchronous-Counters#mod-7-twisted-ring-counter)|
 5|[Gray Counter]()
 
 # Synchronous Up/Down Counter
