@@ -81,6 +81,7 @@ Based on the above equation circuit diagram can be drawn as shown
 
 ![MULTIPLIER4x4 drawio](https://user-images.githubusercontent.com/126596915/227164779-a4256a8f-44de-4efb-a4bd-d7310a9ba84d.png)
 
+[Click this for code files of 4-bit Binary Multiplier](https://github.com/mbits-mirafra/digitalDesignCourse/tree/main/Binary%20Multiplier)
 
 # Multiplier using shift register
 
